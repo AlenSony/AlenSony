@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 14 14">
+<title>Open to collaboration</title>
+<defs><clipPath id="frame"><rect width="14" height="14" rx="0"/></clipPath></defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:beat 2s ease-in-out infinite alternate}@keyframes beat{from{opacity:.1}to{opacity:.4}}
+}
+</style>
+<g clip-path="url(#frame)" shape-rendering="crispEdges">
+<g class="pulse" opacity=".35"><path fill="#49ce91" d="M4 0h6v1h-6zM3 1h8v1h-8zM2 2h10v1h-10zM1 3h12v1h-12zM0 4h14v1h-14zM0 5h14v1h-14zM0 6h14v1h-14zM0 7h14v1h-14zM0 8h14v1h-14zM0 9h14v1h-14zM1 10h12v1h-12zM2 11h10v1h-10zM3 12h8v1h-8zM4 13h6v1h-6z"/></g>
+<path fill="#33bc7f" d="M5 3h4v1h-4zM4 4h6v1h-6zM3 5h8v1h-8zM3 6h8v1h-8zM3 7h8v1h-8zM3 8h8v1h-8zM4 9h6v1h-6zM5 10h4v1h-4z"/></g></svg>

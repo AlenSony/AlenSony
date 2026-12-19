@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>projects</title>
+<defs><clipPath id="frame"><rect width="16" height="16" rx="0"/></clipPath></defs>
+<g clip-path="url(#frame)" shape-rendering="crispEdges">
+<path fill="#232049" d="M1 2h6v1H1zM0 3h1v1H0zM7 3h8v1H7zM0 4h1v1H0zM15 4h1v1H15zM0 5h1v1H0zM15 5h1v1H15zM0 6h1v1H0zM2 6h14v1H2zM0 7h1v1H0zM15 7h1v1H15zM0 8h1v1H0zM15 8h1v1H15zM0 9h1v1H0zM15 9h1v1H15zM0 10h1v1H0zM15 10h1v1H15zM0 11h1v1H0zM15 11h1v1H15zM0 12h1v1H0zM15 12h1v1H15zM1 13h14v1H1z"/><path fill="#ffc16c" d="M1 3h2v1H1zM5 3h2v1H5zM1 4h6v1H1zM1 5h13v1H1zM1 6h1v1H1zM1 8h13v1H1zM1 9h13v1H1zM1 10h13v1H1zM1 11h13v1H1z"/><path fill="#f48661" d="M3 3h2v1H3zM7 4h7v1H7zM1 7h1v1H1zM14 7h1v1H14zM14 8h1v1H14zM14 9h1v1H14zM14 10h1v1H14zM14 11h1v1H14zM1 12h13v1H1z"/><path fill="#bc526f" d="M14 4h1v1H14zM14 5h1v1H14zM14 12h1v1H14z"/><path fill="#fff0ba" d="M2 7h12v1H2z"/></g></svg>
