@@ -52,17 +52,31 @@ I build full-stack apps and local AI tools. I like figuring out what happens whe
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/AlenSony/LogiChain-AI">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/advisor.png">
+        <img src="./assets/advisor.svg" width="100%" alt="Financial Advisor dashboard">
+      </picture>
+    </td>
+    <td>
+      <h3>Financial Advisor</h3>
+      <p>AI agents categorize expenses and flag unusual spending. A simulator shows how different savings plans affect investment goals.</p>
+      <code>Flutter</code> <code>FastAPI</code> <code>LangGraph</code> <code>CrewAI</code>
+      <br><sub><a href="https://github.com/AlenSony/S723-27_PROJECT_GROUP_4_AI-Based-Personalized-Financial-Advisor">Private repository</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/AlenSony/Novara">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/routes.png">
-          <img src="./assets/routes.svg" width="100%" alt="LogiChain AI repository">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/novara.png">
+          <img src="./assets/novara.svg" width="100%" alt="Novara repository">
         </picture>
       </a>
     </td>
     <td>
-      <h3><a href="https://github.com/AlenSony/LogiChain-AI">LogiChain AI</a></h3>
-      <p>Routing agents use traffic, distance, and warehouse capacity to choose the next stop for each package.</p>
-      <code>Python</code> <code>LangGraph</code> <code>A*</code> <code>Dijkstra</code>
+      <h3><a href="https://github.com/AlenSony/Novara">Novara E-Commerce</a></h3>
+      <p>Shoppers can search for phones and other electronics, review their cart, and check out with Razorpay.</p>
+      <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Razorpay</code>
     </td>
   </tr>
 </table>
